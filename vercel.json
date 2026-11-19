@@ -1,8 +1,20 @@
 {
   "functions": {
-    "api/extract-pdf.js": { "maxDuration": 30 },
-    "api/generate-pdf.js": { "maxDuration": 10 },
-    "api/reporte-semanal-inventario.js": { "maxDuration": 30 }
+    "api/extract-pdf.js": {
+      "maxDuration": 30
+    },
+    "api/generate-pdf.js": {
+      "maxDuration": 10
+    },
+    "api/reporte-semanal-inventario.js": {
+      "maxDuration": 30
+    },
+    "api/generate-approval-pdf.js": {
+      "maxDuration": 60
+    },
+    "api/send-approval.js": {
+      "maxDuration": 60
+    }
   },
   "crons": [
     {
